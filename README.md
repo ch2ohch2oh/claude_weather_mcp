@@ -36,3 +36,7 @@ My own example config below. Make sure to restart Claude after making changes.
 ## Demo
 
 ![Claude calling local MCP server](image.png)
+
+The MCP server is visible in Settings > Developer
+
+![Claude developer settings](settings.png)
